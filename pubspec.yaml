@@ -1,0 +1,130 @@
+name: spender
+description: Flutter project with Artisan.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # Icons
+  cupertino_icons: ^1.0.2
+
+  # Router
+  go_router: ^17.0.0
+
+  # UI
+  flutter_screenutil: ^5.7.0
+  shimmer: ^3.0.0
+
+  # Dependency Injection
+  get_it: ^8.3.0
+  injectable: ^2.1.0
+
+  # Local Database
+  hive_flutter: ^1.1.0
+  hive_generator: ^2.0.1
+
+  # Network
+  http: ^1.2.2
+
+  # Firebase
+  firebase_core: ^4.2.1
+
+  # Logger / Info
+  logger: ^2.4.0
+
+  # Toast
+  fluttertoast: ^9.0.0
+
+  # Images & SVGs
+  cached_network_image: ^3.2.3
+  image_picker: ^1.2.1
+  flutter_svg: ^2.0.4
+  country_flags: ^4.1.1
+
+  # Intl Date Formatter
+  intl: ^0.19.0
+
+  # URL Launcher
+  url_launcher: ^6.3.0
+
+  # Permission Handler
+  permission_handler: ^12.0.1
+
+  # State Management / Utilities
+  provider: ^6.1.5+1
+  dropdown_button2: ^2.3.9
+  flutter_animate: ^4.5.2
+  smooth_page_indicator: ^1.2.1
+  animated_bottom_navigation_bar: ^1.4.0
+  tabler_icons: ^2.5.0+1
+  carousel_slider: ^5.1.1
+  intl_phone_field: ^3.2.0
+  google_fonts:
+  cloud_firestore: ^6.1.0
+  firebase_auth: ^6.1.2
+  firebase_storage: ^13.0.4
+  google_sign_in: ^7.2.0
+  sign_in_with_apple: ^7.0.1
+  mask_text_input_formatter: ^2.9.0
+  percent_indicator: ^4.2.5
+
+  fl_chart: ^0.66.2
+  local_auth:
+  firebase_messaging: ^16.0.4
+  flutter_local_notifications: ^19.5.0
+  googleapis_auth: ^2.0.0
+  overlay_support: ^2.1.0
+  device_info_plus: ^12.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints:
+  build_runner: ^2.4.12
+  injectable_generator: ^2.1.4
+
+  # 🧰 Artisan for code generation
+  artisan:
+    git:
+      url: https://github.com/Wolfiz-2-0/artisan
+      ref: beta
+
+  # 🧩 FlutterGen for asset generation
+  flutter_gen_runner: 5.3.2
+  flutter_gen_core: 5.3.2  # 👈 keep these two aligned
+  dart_style: 2.2.5        # 👈 required for compatibility with flutter_gen_core
+
+flutter_gen:
+  output: lib/gen/ # Optional (default: lib/gen/)
+  line_length: 80  # Optional (default: 80)
+
+  integrations:
+    flutter_svg: true
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/svgs/
+    - assets/pngs/
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Bold.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-SemiBold.ttf
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf

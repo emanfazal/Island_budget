@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"coral-cash-app","appId":"1:958812925749:android:94cb0aa3a5b3d014fbe67c","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"coral-cash-app","configurations":{"android":"1:958812925749:android:94cb0aa3a5b3d014fbe67c","ios":"1:958812925749:ios:b48f8560c2dc970cfbe67c"}}}}}}

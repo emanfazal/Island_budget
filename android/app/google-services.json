@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "958812925749",
+    "project_id": "coral-cash-app",
+    "storage_bucket": "coral-cash-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958812925749:android:94cb0aa3a5b3d014fbe67c",
+        "android_client_info": {
+          "package_name": "com.elabdtech.spender"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "958812925749-v61oenekunqolakqjlvbo5hac67cnmru.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2Cam1jCkQzEKNDyHKatHCktAlTLq3w4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "958812925749-v61oenekunqolakqjlvbo5hac67cnmru.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "958812925749-rsbbksi6qrmhhkmj8lofhsqq0rgkkfah.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.elabdtech.spender"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,40 @@
+class RoutePaths {
+  RoutePaths._();
+
+  static const String splash = '/';
+  static const String biometric = '/biometric';
+  static const String onboarding = '/onboarding';
+  static const String welcome = '/welcome';
+  static const String auth = '/auth';
+  static const String resetPassword = '/resetPassword';
+  static const String bottomNavbar = '/bottomNavbar';
+  static const String editProfile = '/editProfile';
+  static const String addTransactions = '/addTransactions';
+  static const String addTransactionSelection = '/addTransactionSelection';
+  static const String addAccount = '/addAccount';
+  static const String addReminder = '/addReminder';
+  static const String addSplit = '/addSplit';
+  static const String addBudget = '/addBudget';
+  static const String accountDetail = '/accountDetail';
+  static const String notification = '/notification';
+  static const String notificationSetting = '/notificationSetting';
+  static const String splitDetail = '/splitDetail';
+  static const String aboutSpender = '/aboutSpender';
+  static const String aboutUs = '/aboutUs';
+  static const String privacyPolicy = '/privacyPolicy';
+  static const String termsAndConditions = '/termsAndConditions';
+  static const String contactUs = '/contactUs';
+  static const String sendFeedback = '/sendFeedback';
+  static const String security = '/security';
+  static const String updatePassword = '/updatePassword';
+  static const String searchTransaction = '/searchTransaction';
+  static const String devices = '/devices';
+  static const String allAccounts = '/allAccounts';
+  static const String allReminders = '/allReminders';
+  static const String transactionDetail = '/transactionDetail';
+  static const String addGoal = '/addGoal';
+  static const String addContribution = '/addContribution';
+  static const String allContribution = '/allContribution';
+  static const String transactionHistoryScreen = '/transactionHistoryScreen';
+  static const String languageSelectionView = '/languageSelectionView';
+}
